@@ -1,0 +1,28 @@
+# Channel Ready Requirements
+
+The `channel_ready` message (Type 36) is sent after the funding transaction has
+reached sufficient depth.
+
+## Sending Node Constraints
+- **Depth:** SHOULD wait until the funding transaction has reached the
+  `minimum_depth` agreed upon in `accept_channel`. The channel opener MAY send
+  it earlier.
+- **Content:** MUST provide the `second_per_commitment_point` for the next state
+  updates.
+
+## Receiving Node Constraints
+- **Validation:** MUST check that the `second_per_commitment_point` is a valid
+  point.
+- **State Transition:** Upon receiving `channel_ready` from the peer, the
+  channel transitions to normal operation.
+- **Announcement:** If `announce_channel` bit was set, SHOULD send
+  `announcement_signatures` to exchange signatures for gossip.
+
+Tags: #requirement #bolt-2 #channel-establishment
+
+## References
+- Defined in: [[202602131230-36-channel-ready-activates-operation.md]]
+- Workflow: [[202602131226-v1-workflow-locks-parameters.md]]
+
+## Backlinks
+- [[202602131230-36-channel-ready-activates-operation.md]]

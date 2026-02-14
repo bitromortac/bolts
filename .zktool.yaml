@@ -1,0 +1,4 @@
+root: "zk"
+federation:
+  shared:
+    path: "/home/user/Projects/internal/zk-spec"
