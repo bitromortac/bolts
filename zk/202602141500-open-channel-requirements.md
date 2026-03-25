@@ -15,14 +15,19 @@ but only after authentication is complete.
   propagate transactions on the network (e.g., 546 satoshis for Bitcoin).
 - **Reserve:** MUST set `channel_reserve_satoshis` to be greater than or
   equal to `dust_limit_satoshis` (1% of funding is suggested).
+- **TLV & Feature Bits:** If `option_upfront_shutdown_script` is negotiated,
+  MUST include `upfront_shutdown_script`. If `open_channel_tlvs` is included,
+  MUST set `channel_type` to a negotiated type.
 
 ## Receiving Node Constraints
 - **Chain Hash:** MUST reject the channel if `chain_hash` is unknown.
 - **Funding Amount:** MUST reject if `funding_satoshis` is too low (e.g., below
-  dust limit).
+  dust limit) or if `option_dual_fund` has been negotiated (fail the channel).
 - **Push Amount:** MUST reject if `push_msat` exceeds `funding_satoshis` *
   1000.
 - **Dust Limit:** MUST reject if `dust_limit_satoshis` is unreasonably high.
+- **Channel Type:** MUST fail the channel if a `channel_type` is missing when
+  expected, or if the connection was re-established before `funding_created`.
 
 Tags: #requirement #bolt-2 #channel-establishment #v1
 

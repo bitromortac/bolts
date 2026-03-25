@@ -18,6 +18,12 @@ message, signifying acceptance of the channel parameters.
 ## Receiving Node Constraints
 - **Validation:** MUST validate that the parameters in `accept_channel` are
   compatible with its own constraints (e.g., reserve vs dust limit).
+- **Dust Limit vs Reserve:** MUST fail the channel if `channel_reserve_satoshis`
+  is less than `dust_limit_satoshis` within the `open_channel` message or vice
+  versa.
+- **Channel Type:** MUST fail the channel if `channel_type` does not match the
+  type from `open_channel`, or if `channel_type` is entirely missing when expected.
+- **Minimum Depth:** MAY fail the channel if `minimum_depth` is unreasonably large.
 - **Abort:** MUST send an error and close the connection if parameters are
   invalid or unacceptable.
 

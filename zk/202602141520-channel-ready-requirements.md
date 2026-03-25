@@ -9,6 +9,10 @@ reached sufficient depth.
   it earlier.
 - **Content:** MUST provide the `second_per_commitment_point` for the next state
   updates.
+- **SCID Alias:** If `option_scid_alias` was negotiated, MUST set the
+  `short_channel_id` `alias`. The alias MUST NOT collide with existing aliases,
+  and SHOULD be unrelated to the real `short_channel_id` if the channel was
+  announced.
 
 ## Receiving Node Constraints
 - **Validation:** MUST check that the `second_per_commitment_point` is a valid
