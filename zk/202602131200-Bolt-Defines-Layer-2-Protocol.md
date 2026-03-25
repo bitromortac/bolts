@@ -47,4 +47,4 @@ Tags: #bolt #lightning #protocol #index #entry-point
 - [Bolt 2 Peer Protocol Manages Channels](202602131272-bolt-2-peer-protocol-manages-channels.md)
 - [Bolt Protocol Requirements](202602141545-Bolt-protocol-requirements.md)
 - [Zettel Spec Mapping Rules](202602142000-zettel-spec-mapping-rules.md)
-- [Bolt 11 Invoice Format Encodes Payment Requests](202602151000-bolt-11-invoice-format-encodes-payment-requests.md)
+- [Bolt 11 Invoice Format Encodes Payment Requests](202602151000-bolt-11-invoice-format.md)
