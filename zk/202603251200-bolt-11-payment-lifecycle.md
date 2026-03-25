@@ -20,4 +20,4 @@ Tags: #bolt-11 #protocol #lifecycle #invoices
 - Invoice Format: [BOLT 11 Invoice Format Encodes Payment Requests](202602151000-bolt-11-invoice-format.md)
 
 ## Backlinks
-- [Bolt 11 Payer Payee Requirements](202603251205-bolt-11-payer-payee-rules.md)
+- [Bolt 11 Payer Payee Rules](202603251205-bolt-11-payer-payee-rules.md)

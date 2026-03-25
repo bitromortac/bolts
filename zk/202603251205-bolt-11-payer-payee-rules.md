@@ -24,4 +24,4 @@ Tags: #bolt-11 #requirement #invoices #lifecycle
 - Interaction Lifecycle: [BOLT 11 Payer and Payee Interactions Define Payment Lifecycle](202603251200-bolt-11-payment-lifecycle.md)
 
 ## Backlinks
-- [Bolt 11 Payer Payee Interactions Define Payment Lifecycle](202603251200-bolt-11-payment-lifecycle.md)
+- [Bolt 11 Payment Lifecycle](202603251200-bolt-11-payment-lifecycle.md)

@@ -43,7 +43,7 @@ Tags: #bolt-11 #invoices #payment-request #encoding #protocol
 
 ## Backlinks
 - [Invoices Encode Payment Purpose](202602131206-invoices-encode-payment-purpose.md)
-- [Bolt 11 Writer Encoding Requirements](202602151005-bolt-11-writer-rules.md)
-- [Bolt 11 Reader Parsing Requirements](202602151006-bolt-11-reader-rules.md)
+- [Bolt 11 Writer Rules](202602151005-bolt-11-writer-rules.md)
+- [Bolt 11 Reader Rules](202602151006-bolt-11-reader-rules.md)
 - [Bolt 11 Requirements](202602151010-Bolt-11-requirements.md)
-- [Bolt 11 Payer Payee Interactions Define Payment Lifecycle](202603251200-bolt-11-payment-lifecycle.md)
+- [Bolt 11 Payment Lifecycle](202603251200-bolt-11-payment-lifecycle.md)
