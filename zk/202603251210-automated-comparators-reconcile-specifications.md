@@ -30,3 +30,4 @@ Tags: #ai #automation #zettelkasten #maintenance
 - Supports: [Zettelkasten Enables Automated Architectural Conformance Reviews](shared/202601081138-zk-for-automated-reviews.md)
 
 ## Backlinks
+- [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)

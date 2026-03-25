@@ -20,9 +20,9 @@ spendable only with both their signatures.
 Tags: #core-concept #channels #off-chain
 
 ## References
-- See protocol: [BOLT #2: Channel Establishment](../02-peer-protocol.md)
-- See format: [BOLT #3: Funding Transaction Output](../03-transactions.md)
-- See handling: [BOLT #5: On-chain Transaction Handling](../05-onchain.md)
+- See protocol: [BOLT #2: Channel Establishment](202602131272-bolt-2-peer-protocol-manages-channels.md)
+- See format: [BOLT #3: Funding Transaction Output](202602131208-funding-tx-locks-channel-funds.md)
+- See handling: [BOLT #5: On-chain Transaction Handling](202602131260-channel-closure-methods-enforce-integrity.md)
 
 ## Backlinks
 - [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)

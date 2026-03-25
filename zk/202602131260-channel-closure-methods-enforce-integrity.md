@@ -27,6 +27,7 @@ Tags: #channel-lifecycle #on-chain #security #dispute-resolution
 
 ## Backlinks
 - [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)
+- [Channels Facilitate Mutual Exchange](202602131202-channels-facilitate-mutual-exchange.md)
 - [Bolt 2 Peer Protocol Manages Channels](202602131272-bolt-2-peer-protocol-manages-channels.md)
 - [Shutdown Requirements](202602141620-shutdown-requirements.md)
 - [Closing Signed Requirements](202602141625-closing-signed-requirements.md)

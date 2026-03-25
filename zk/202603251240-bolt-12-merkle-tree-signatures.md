@@ -38,7 +38,7 @@ Tags: #bolt-12 #cryptography #privacy #signature
 
 ## References
 - Entry Point: [BOLT 12 Negotiation Protocol Drives Offers and Invoices](202603251215-Bolt-12-offers-protocol.md)
-- Defined in: [Signature Calculation](../02-peer-protocol.md) (Note: BOLT 12 spec defines this for internal structures)
+- Defined in: [Signature Calculation](202603251350-bolt-12-signature-calculation.md) (Note: BOLT 12 spec defines this for internal structures)
 
 ## Backlinks
 - [Bolt 12 Offers Protocol](202603251215-Bolt-12-offers-protocol.md)

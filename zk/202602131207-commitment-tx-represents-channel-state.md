@@ -27,6 +27,7 @@ Tags: #protocol #transaction #channel-state
 
 ## Backlinks
 - [Channels Facilitate Mutual Exchange](202602131202-channels-facilitate-mutual-exchange.md)
+- [Conditional Payments Connect Networks](202602131203-conditional-payments-connect-networks.md)
 - [Funding Tx Locks Channel Funds](202602131208-funding-tx-locks-channel-funds.md)
 - [Commitment Number Tracks Updates](202602131214-commitment-number-tracks-updates.md)
 - [Penalty Tx Punishes Cheating](202602131219-penalty-tx-punishes-cheating.md)

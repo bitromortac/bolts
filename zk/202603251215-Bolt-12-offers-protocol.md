@@ -47,6 +47,7 @@ Tags: #requirement #bolt-12 #entry-point #protocol
 ## References
 
 ## Backlinks
+- [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)
 - [Bolt 12 Payment Flow Scenarios](202603251220-bolt-12-payment-flow-scenarios.md)
 - [Bolt 12 Merkle Tree Signatures](202603251240-bolt-12-merkle-tree-signatures.md)
 - [Bolt 12 Test Vectors](202603251245-bolt-12-test-vectors.md)

@@ -19,7 +19,7 @@ backups.
 Tags: #protocol #backup #peer-storage #redundancy
 
 ## References
-- Option: [BOLT #9](../09-features.md)
+- Option: [BOLT #9](202602131238-16-init-message-reveals-features.md)
 - Message: [Storage transfer](202602131236-07-peer-storage-message-transfers-blobs.md)
 - Retrieval: [Storage retrieval](202602131237-09-peer-storage-retrieval-message-recovers-blobs.md)
 

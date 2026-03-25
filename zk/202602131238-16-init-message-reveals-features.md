@@ -30,5 +30,6 @@ Tags: #protocol #message #setup #initialization
 
 ## Backlinks
 - [Setup Messages Coordinate Connection](202602131213-setup-messages-coordinate-connection.md)
+- [Peer Storage Backs Up Critical Data](202602131233-peer-storage-backs-up-critical-data.md)
 - [Bolt 1 Base Protocol Defines Messaging](202602131271-bolt-1-base-protocol-defines-messaging.md)
 - [Init Message Requirements](202602141535-init-message-requirements.md)

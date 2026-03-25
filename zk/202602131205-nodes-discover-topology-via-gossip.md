@@ -17,8 +17,8 @@ assisted node location.
 Tags: #topology #discovery #gossip
 
 ## References
-- See protocol: [BOLT #7: P2P Node and Channel Discovery](../07-routing-gossip.md)
-- See bootstrap: [BOLT #10: DNS Bootstrap and Assisted Node Location](../10-dns-bootstrap.md)
+- See protocol: [BOLT #7: P2P Node and Channel Discovery](202602131271-bolt-1-base-protocol-defines-messaging.md)
+- See bootstrap: [BOLT #10: DNS Bootstrap and Assisted Node Location](202602131217-dns-bootstrap-resolves-initial-nodes.md)
 
 ## Backlinks
 - [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)

@@ -46,6 +46,7 @@ Tags: #bolt-12 #cryptography #signature #protocol #requirement
   Revelation](202603251240-bolt-12-merkle-tree-signatures.md)
 
 ## Backlinks
+- [Bolt 12 Merkle Tree Signatures](202603251240-bolt-12-merkle-tree-signatures.md)
 - [Bolt 12 Invoice Request Writer Requirements](202603251325-bolt-12-invoice-request-writer-requirements.md)
 - [Bolt 12 Invoice Request Reader Requirements](202603251330-bolt-12-invoice-request-reader-requirements.md)
 - [Bolt 12 Invoice Writer Requirements](202603251335-bolt-12-invoice-writer-requirements.md)

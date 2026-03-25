@@ -28,6 +28,7 @@ Tags: #protocol #message #htlc #payment
 - Uses: [Invoices](202602131206-invoices-encode-payment-purpose.md) (payment hash)
 
 ## Backlinks
+- [Conditional Payments Connect Networks](202602131203-conditional-payments-connect-networks.md)
 - [Htlc Enables Trustless Payments](202602131209-htlc-enables-trustless-payments.md)
 - [Normal Operation Uses Htlcs](202602131245-normal-operation-uses-htlcs.md)
 - [130 Update Fulfill Htlc Supplies Preimage](202602131265-130-update-fulfill-htlc-supplies-preimage.md)

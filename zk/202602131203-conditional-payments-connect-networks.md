@@ -16,8 +16,8 @@ recipient's output.
 Tags: #core-concept #payments #htlc
 
 ## References
-- See protocol: [BOLT #2: Adding an HTLC](../02-peer-protocol.md)
-- See format: [BOLT #3: Commitment Transaction](../03-transactions.md)
+- See protocol: [BOLT #2: Adding an HTLC](202602131275-128-update-add-htlc-proposes-payment.md)
+- See format: [BOLT #3: Commitment Transaction](202602131207-commitment-tx-represents-channel-state.md)
 
 ## Backlinks
 - [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)

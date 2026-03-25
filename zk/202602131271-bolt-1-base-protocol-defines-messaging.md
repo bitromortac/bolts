@@ -40,6 +40,7 @@ Tags: #bolt #specification #messaging #protocol
 
 ## Backlinks
 - [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)
+- [Nodes Discover Topology Via Gossip](202602131205-nodes-discover-topology-via-gossip.md)
 - [Odd Rule Enables Extensibility](202602131211-odd-rule-enables-extensibility.md)
 - [Tlv Ensures Backward Compatibility](202602131212-tlv-ensures-backward-compatibility.md)
 - [Setup Messages Coordinate Connection](202602131213-setup-messages-coordinate-connection.md)

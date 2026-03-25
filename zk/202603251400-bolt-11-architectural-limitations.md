@@ -31,3 +31,4 @@ Tags: #bolt-11 #protocol #design-decision #privacy
 - Context: [BOLT 11 Requirements](202602151010-Bolt-11-requirements.md)
 
 ## Backlinks
+- [Bolt 12 Offers Protocol](202603251215-Bolt-12-offers-protocol.md)

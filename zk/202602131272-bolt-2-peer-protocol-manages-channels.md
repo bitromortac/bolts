@@ -31,6 +31,7 @@ Tags: #bolt #specification #channel #lifecycle #protocol
 
 ## Backlinks
 - [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)
+- [Channels Facilitate Mutual Exchange](202602131202-channels-facilitate-mutual-exchange.md)
 - [V1 Workflow Locks Parameters](202602131226-v1-workflow-locks-parameters.md)
 - [38 Shutdown Message Initiates Channel Close](202602131267-38-shutdown-message-initiates-channel-close.md)
 - [Bolt 1 Base Protocol Defines Messaging](202602131271-bolt-1-base-protocol-defines-messaging.md)
