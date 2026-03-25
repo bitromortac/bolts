@@ -21,8 +21,8 @@ reached sufficient depth.
 Tags: #requirement #bolt-2 #channel-establishment
 
 ## References
-- Defined in: [[202602131230-36-channel-ready-activates-operation.md]]
-- Workflow: [[202602131226-v1-workflow-locks-parameters.md]]
+- Defined in: [Channel ready](202602131230-36-channel-ready-activates-operation.md)
+- Workflow: [v1 establishment](202602131226-v1-workflow-locks-parameters.md)
 
 ## Backlinks
-- [[202602131230-36-channel-ready-activates-operation.md]]
+- [36 Channel Ready Activates Operation](202602131230-36-channel-ready-activates-operation.md)

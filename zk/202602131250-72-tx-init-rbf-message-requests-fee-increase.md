@@ -22,11 +22,11 @@ inputs be used in the next negotiation phase.
 Tags: #protocol #message #transaction-construction #rbf
 
 ## References
-- RBF Logic: [[202602131229-interactive-updates-enable-replacement.md]]
-- Acknowledgement: [[202602131251-73-tx-ack-rbf-message-accepts-fee-increase.md]]
+- RBF Logic: [Interactive updates](202602131229-interactive-updates-enable-replacement.md)
+- Acknowledgement: [Tx ack RBF](202602131251-73-tx-ack-rbf-message-accepts-fee-increase.md)
 
 ## Backlinks
-- [[202602131229-interactive-updates-enable-replacement.md]]
-- [[202602131251-73-tx-ack-rbf-message-accepts-fee-increase.md]]
-- [[202602131262-channel-establishment-v2-supports-collaboration.md]]
-- [[202602131272-bolt-2-peer-protocol-manages-channels.md]]
+- [Interactive Updates Enable Replacement](202602131229-interactive-updates-enable-replacement.md)
+- [73 Tx Ack Rbf Message Accepts Fee Increase](202602131251-73-tx-ack-rbf-message-accepts-fee-increase.md)
+- [Channel Establishment V2 Supports Collaboration](202602131262-channel-establishment-v2-supports-collaboration.md)
+- [Bolt 2 Peer Protocol Manages Channels](202602131272-bolt-2-peer-protocol-manages-channels.md)

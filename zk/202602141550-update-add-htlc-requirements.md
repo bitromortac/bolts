@@ -26,9 +26,9 @@ commitment transaction.
 Tags: #requirement #bolt-2 #htlc #operation
 
 ## References
-- Defined in: [[202602131275-128-update-add-htlc-proposes-payment.md]]
-- Logic: [[202602131245-normal-operation-uses-htlcs.md]]
+- Defined in: [Add HTLC message](202602131275-128-update-add-htlc-proposes-payment.md)
+- Logic: [Normal operation](202602131245-normal-operation-uses-htlcs.md)
 
 ## Backlinks
-- [[202602131275-128-update-add-htlc-proposes-payment.md]]
-- [[202602141530-Bolt-2-requirements.md]]
+- [128 Update Add Htlc Proposes Payment](202602131275-128-update-add-htlc-proposes-payment.md)
+- [Bolt 2 Requirements](202602141530-Bolt-2-requirements.md)

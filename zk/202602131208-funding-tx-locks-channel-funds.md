@@ -12,8 +12,8 @@ rules.
 Tags: #transaction #funding #on-chain
 
 ## References
-- Spends: [[202602131202-channels-facilitate-mutual-exchange.md]]
-- Spent by: [[202602131207-commitment-tx-represents-channel-state.md]]
+- Spends: [Payment channels](202602131202-channels-facilitate-mutual-exchange.md)
+- Spent by: [Commitment transaction](202602131207-commitment-tx-represents-channel-state.md)
 
 ## Backlinks
-- [[202602131202-channels-facilitate-mutual-exchange.md]]
+- [Channels Facilitate Mutual Exchange](202602131202-channels-facilitate-mutual-exchange.md)

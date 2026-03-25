@@ -9,26 +9,23 @@ off-chain method of mutual exchange between the two peers.
 Initially, each party holds a bitcoin transaction that sends all the funds back
 to one party. To transact, they sign a new bitcoin transaction that splits these
 funds differently and invalidate the previous transaction so it cannot be spent.
-These updates are contained within a
-[[202602131207-commitment-tx-represents-channel-state.md]].
+These updates are contained within a [commitment
+transaction](202602131207-commitment-tx-represents-channel-state.md).
 
 ## Funding
 The channel is established via a
-[[202602131208-funding-tx-locks-channel-funds.md]] which is spendable only with
-both their signatures.
+[funding transaction](202602131208-funding-tx-locks-channel-funds.md) which is
+spendable only with both their signatures.
 
 Tags: #core-concept #channels #off-chain
 
 ## References
-- See protocol: [BOLT #2: Channel
-  Establishment](02-peer-protocol.md#channel-establishment)
-- See format: [BOLT #3: Funding Transaction
-  Output](03-transactions.md#funding-transaction-output)
-- See handling: [BOLT #5: Recommendations for On-chain Transaction
-  Handling](05-onchain.md)
+- See protocol: [BOLT #2: Channel Establishment](../02-peer-protocol.md)
+- See format: [BOLT #3: Funding Transaction Output](../03-transactions.md)
+- See handling: [BOLT #5: On-chain Transaction Handling](../05-onchain.md)
 
 ## Backlinks
-- [[202602131200-Bolt-Defines-Layer-2-Protocol.md]]
-- [[202602131201-lightning-enables-fast-payments.md]]
-- [[202602131208-funding-tx-locks-channel-funds.md]]
-- [[202602131235-lightning-peer-facilitates-communication.md]]
+- [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)
+- [Lightning Enables Fast Payments](202602131201-lightning-enables-fast-payments.md)
+- [Funding Tx Locks Channel Funds](202602131208-funding-tx-locks-channel-funds.md)
+- [Lightning Peer Facilitates Communication](202602131235-lightning-peer-facilitates-communication.md)

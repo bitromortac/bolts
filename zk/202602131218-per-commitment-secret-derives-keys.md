@@ -16,11 +16,11 @@ of secrets to be able to reconstruct any previous secret revealed by the peer.
 Tags: #cryptography #derivation #storage #revocation
 
 ## References
-- Used for: [[202602131223-revocation-key-enforces-state.md]]
-- Exchanged in: [[202602131276-133-revoke-and-ack-syncs-state.md]]
+- Used for: [Revocation key](202602131223-revocation-key-enforces-state.md)
+- Exchanged in: [Revoke and ack](202602131276-133-revoke-and-ack-syncs-state.md)
 
 ## Backlinks
-- [[202602131207-commitment-tx-represents-channel-state.md]]
-- [[202602131219-penalty-tx-punishes-cheating.md]]
-- [[202602131223-revocation-key-enforces-state.md]]
-- [[202602131254-136-channel-reestablish-message-synchronizes-reconnection.md]]
+- [Commitment Tx Represents Channel State](202602131207-commitment-tx-represents-channel-state.md)
+- [Penalty Tx Punishes Cheating](202602131219-penalty-tx-punishes-cheating.md)
+- [Revocation Key Enforces State](202602131223-revocation-key-enforces-state.md)
+- [136 Channel Reestablish Message Synchronizes Reconnection](202602131254-136-channel-reestablish-message-synchronizes-reconnection.md)

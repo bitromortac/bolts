@@ -27,8 +27,8 @@ Implementations MUST pass tests for:
 Tags: #requirement #bolt-1 #tlv #testing
 
 ## References
-- Format Definition: [[202602131212-tlv-ensures-backward-compatibility.md]]
-- Requirements: [[202602141705-bolt-1-tlv-requirements.md]]
+- Format Definition: [TLV format](202602131212-tlv-ensures-backward-compatibility.md)
+- Requirements: [BOLT #1 TLV requirements](202602141705-bolt-1-tlv-requirements.md)
 
 ## Backlinks
-- [[202602141705-bolt-1-tlv-requirements.md]]
+- [Bolt 1 Tlv Requirements](202602141705-bolt-1-tlv-requirements.md)

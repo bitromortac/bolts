@@ -20,9 +20,9 @@ output.
 Tags: #protocol #message #channel-establishment #v1
 
 ## References
-- Constraints: [[202602141510-funding-created-requirements.md]]
-- Part of: [[202602131226-v1-workflow-locks-parameters.md]]
+- Constraints: [Funding created constraints](202602141510-funding-created-requirements.md)
+- Part of: [v1 establishment](202602131226-v1-workflow-locks-parameters.md)
 
 ## Backlinks
-- [[202602131226-v1-workflow-locks-parameters.md]]
-- [[202602141510-funding-created-requirements.md]]
+- [V1 Workflow Locks Parameters](202602131226-v1-workflow-locks-parameters.md)
+- [Funding Created Requirements](202602141510-funding-created-requirements.md)

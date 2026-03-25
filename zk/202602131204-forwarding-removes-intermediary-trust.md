@@ -21,9 +21,9 @@ with no risk of intermediaries stealing funds.
 Tags: #lightning-network #security #routing #trust-minimization
 
 ## References
-- Implementation: [[202602131209-htlc-enables-trustless-payments.md]]
-- Routing Logic: [[202602131285-onion-routing-ensures-privacy.md]]
+- Implementation: [HTLC payments](202602131209-htlc-enables-trustless-payments.md)
+- Routing Logic: [Onion routing](202602131285-onion-routing-ensures-privacy.md)
 
 ## Backlinks
-- [[202602131209-htlc-enables-trustless-payments.md]]
-- [[202602131285-onion-routing-ensures-privacy.md]]
+- [Htlc Enables Trustless Payments](202602131209-htlc-enables-trustless-payments.md)
+- [Onion Routing Ensures Privacy](202602131285-onion-routing-ensures-privacy.md)

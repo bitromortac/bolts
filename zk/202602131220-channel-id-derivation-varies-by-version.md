@@ -17,7 +17,7 @@ process, before the funding transaction is finalized or confirmed.
 Tags: #protocol #identifier #channel #v1 #v2
 
 ## References
-- Used in: [[202602131259-channel-id-uniquely-identifies-channels.md]]
+- Used in: [Channel identification](202602131259-channel-id-uniquely-identifies-channels.md)
 
 ## Backlinks
-- [[202602131243-35-funding-signed-message-completes-signatures.md]]
+- [35 Funding Signed Message Completes Signatures](202602131243-35-funding-signed-message-completes-signatures.md)

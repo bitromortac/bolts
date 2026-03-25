@@ -16,7 +16,7 @@ If DNS fails, hardcoded node addresses or manual peer entry can be used.
 Tags: #protocol #discovery #bootstrapping #dns
 
 ## References
-- Used for: [[202602131205-nodes-discover-topology-via-gossip.md]]
+- Used for: [Nodes discovery](202602131205-nodes-discover-topology-via-gossip.md)
 
 ## Backlinks
-- [[202602131205-nodes-discover-topology-via-gossip.md]]
+- [Nodes Discover Topology Via Gossip](202602131205-nodes-discover-topology-via-gossip.md)

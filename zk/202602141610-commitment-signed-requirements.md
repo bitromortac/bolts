@@ -32,10 +32,10 @@ protocol conformance.
 Tags: #requirement #bolt-2 #commitment #operation
 
 ## References
-- Defined in: [[202602131274-132-commitment-signed-updates-state.md]]
-- Logic: [[202602131245-normal-operation-uses-htlcs.md]]
-- Response: [[202602131276-133-revoke-and-ack-syncs-state.md]]
+- Defined in: [Commitment message](202602131274-132-commitment-signed-updates-state.md)
+- Logic: [Normal operation](202602131245-normal-operation-uses-htlcs.md)
+- Response: [Revoke and ack](202602131276-133-revoke-and-ack-syncs-state.md)
 
 ## Backlinks
-- [[202602131274-132-commitment-signed-updates-state.md]]
-- [[202602141530-Bolt-2-requirements.md]]
+- [132 Commitment Signed Updates State](202602131274-132-commitment-signed-updates-state.md)
+- [Bolt 2 Requirements](202602141530-Bolt-2-requirements.md)

@@ -15,8 +15,8 @@ sign.
 Tags: #protocol #transaction #signing #concurrency
 
 ## References
-- Used in: [[202602131249-71-tx-signatures-message-exchanges-witnesses.md]]
+- Used in: [Witness exchange](202602131249-71-tx-signatures-message-exchanges-witnesses.md)
 
 ## Backlinks
-- [[202602131249-71-tx-signatures-message-exchanges-witnesses.md]]
-- [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
+- [71 Tx Signatures Message Exchanges Witnesses](202602131249-71-tx-signatures-message-exchanges-witnesses.md)
+- [Interactive Transaction Construction Enables Collaboration](202602131261-interactive-transaction-construction-enables-collaboration.md)

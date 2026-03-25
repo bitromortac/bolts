@@ -20,10 +20,10 @@ sub-protocol requiring quiescence) is sent.
 Tags: #protocol #channel-state #synchronization #maintenance
 
 ## References
-- Initiated by: [[202602131284-02-stfu-initiates-quiescence.md]]
-- Required for: [[202602131262-channel-establishment-v2-supports-collaboration.md]]
+- Initiated by: [STFU message](202602131284-02-stfu-initiates-quiescence.md)
+- Required for: [Channel v2 establishment](202602131262-channel-establishment-v2-supports-collaboration.md)
 
 ## Backlinks
-- [[202602131245-normal-operation-uses-htlcs.md]]
-- [[202602131284-02-stfu-initiates-quiescence.md]]
-- [[202602141745-quiescence-requirements.md]]
+- [Normal Operation Uses Htlcs](202602131245-normal-operation-uses-htlcs.md)
+- [02 Stfu Initiates Quiescence](202602131284-02-stfu-initiates-quiescence.md)
+- [Quiescence Requirements](202602141745-quiescence-requirements.md)

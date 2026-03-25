@@ -16,9 +16,9 @@ reconnection, following the initial feature negotiation.
 Tags: #protocol #message #recovery #peer-storage
 
 ## References
-- Context: [[202602131233-peer-storage-backs-up-critical-data.md]]
-- Storage: [[202602131236-07-peer-storage-message-transfers-blobs.md]]
+- Context: [Peer storage](202602131233-peer-storage-backs-up-critical-data.md)
+- Storage: [Storage transfer](202602131236-07-peer-storage-message-transfers-blobs.md)
 
 ## Backlinks
-- [[202602131233-peer-storage-backs-up-critical-data.md]]
-- [[202602131236-07-peer-storage-message-transfers-blobs.md]]
+- [Peer Storage Backs Up Critical Data](202602131233-peer-storage-backs-up-critical-data.md)
+- [07 Peer Storage Message Transfers Blobs](202602131236-07-peer-storage-message-transfers-blobs.md)

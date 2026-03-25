@@ -20,9 +20,8 @@ contribution or set constraints on the types of inputs to be used.
 Tags: #protocol #message #transaction-construction #rbf
 
 ## References
-- Protocol:
-  [[202602131221-interactive-construction-builds-txs-collaborative.md]]
-- Request: [[202602131250-72-tx-init-rbf-message-requests-fee-increase.md]]
+- Protocol: [Interactive construction](202602131221-interactive-construction-builds-txs-collaborative.md)
+- Request: [RBF initiation](202602131250-72-tx-init-rbf-message-requests-fee-increase.md)
 
 ## Backlinks
-- [[202602131250-72-tx-init-rbf-message-requests-fee-increase.md]]
+- [72 Tx Init Rbf Message Requests Fee Increase](202602131250-72-tx-init-rbf-message-requests-fee-increase.md)

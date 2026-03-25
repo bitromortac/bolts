@@ -16,9 +16,9 @@ properties including sender privacy, receiver privacy, and route privacy.
 Tags: #protocol #privacy #security #routing
 
 ## References
-- Used in: [[202602131204-forwarding-removes-intermediary-trust.md]]
-- Used in: [[202602131275-128-update-add-htlc-proposes-payment.md]]
+- Used in: [Forwarding logic](202602131204-forwarding-removes-intermediary-trust.md)
+- Used in: [Update add HTLC](202602131275-128-update-add-htlc-proposes-payment.md)
 
 ## Backlinks
-- [[202602131200-Bolt-Defines-Layer-2-Protocol.md]]
-- [[202602131204-forwarding-removes-intermediary-trust.md]]
+- [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)
+- [Forwarding Removes Intermediary Trust](202602131204-forwarding-removes-intermediary-trust.md)

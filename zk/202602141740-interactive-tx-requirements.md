@@ -27,8 +27,8 @@ preventing fee-griefing by ensuring only confirmed or specific inputs are used.
 Tags: #requirement #bolt-2 #dual-funding #establishment
 
 ## References
-- Defined in: [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
-- Protocol: [[202602131262-channel-establishment-v2-supports-collaboration.md]]
+- Defined in: [Interactive construction](202602131261-interactive-transaction-construction-enables-collaboration.md)
+- Protocol: [Channel v2 establishment](202602131262-channel-establishment-v2-supports-collaboration.md)
 
 ## Backlinks
-- [[202602141530-Bolt-2-requirements.md]]
+- [Bolt 2 Requirements](202602141530-Bolt-2-requirements.md)

@@ -19,8 +19,8 @@ which onion caused the error.
 Tags: #protocol #message #htlc #error-handling
 
 ## References
-- Alternative to: [[202602131266-131-update-fail-htlc-reports-failure.md]]
-- Part of: [[202602131245-normal-operation-uses-htlcs.md]]
+- Alternative to: [HTLC fail](202602131266-131-update-fail-htlc-reports-failure.md)
+- Part of: [Normal operation](202602131245-normal-operation-uses-htlcs.md)
 
 ## Backlinks
-- [[202602131266-131-update-fail-htlc-reports-failure.md]]
+- [131 Update Fail Htlc Reports Failure](202602131266-131-update-fail-htlc-reports-failure.md)

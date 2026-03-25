@@ -17,7 +17,7 @@ attempt a `shutdown` if permitted.
 Tags: #protocol #message #error-handling #logging
 
 ## References
-- Defined in: [[202602131271-bolt-1-base-protocol-defines-messaging.md]]
+- Defined in: [Base messaging](202602131271-bolt-1-base-protocol-defines-messaging.md)
 
 ## Backlinks
-- [[202602131240-17-error-message-reports-fatal-failures.md]]
+- [17 Error Message Reports Fatal Failures](202602131240-17-error-message-reports-fatal-failures.md)

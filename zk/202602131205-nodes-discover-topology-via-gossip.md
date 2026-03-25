@@ -11,16 +11,15 @@ map of the network without relying on a central authority.
 
 ## Bootstrap
 Initial network bootstrap is handled via
-[[202602131217-dns-bootstrap-resolves-initial-nodes.md]] or assisted node
-location.
+[DNS bootstrap](202602131217-dns-bootstrap-resolves-initial-nodes.md) or
+assisted node location.
 
 Tags: #topology #discovery #gossip
 
 ## References
-- See protocol: [BOLT #7: P2P Node and Channel Discovery](07-routing-gossip.md)
-- See bootstrap: [BOLT #10: DNS Bootstrap and Assisted Node
-  Location](10-dns-bootstrap.md)
+- See protocol: [BOLT #7: P2P Node and Channel Discovery](../07-routing-gossip.md)
+- See bootstrap: [BOLT #10: DNS Bootstrap and Assisted Node Location](../10-dns-bootstrap.md)
 
 ## Backlinks
-- [[202602131200-Bolt-Defines-Layer-2-Protocol.md]]
-- [[202602131217-dns-bootstrap-resolves-initial-nodes.md]]
+- [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)
+- [Dns Bootstrap Resolves Initial Nodes](202602131217-dns-bootstrap-resolves-initial-nodes.md)

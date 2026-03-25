@@ -26,8 +26,8 @@ in BOLT #1.
 Tags: #requirement #bolt-1 #messaging #protocol
 
 ## References
-- Protocol Definition: [[202602131271-bolt-1-base-protocol-defines-messaging.md]]
-- Format Logic: [[202602131211-odd-rule-enables-extensibility.md]]
+- Protocol Definition: [Base protocol](202602131271-bolt-1-base-protocol-defines-messaging.md)
+- Format Logic: [Odd rule](202602131211-odd-rule-enables-extensibility.md)
 
 ## Backlinks
-- [[202602141540-Bolt-1-requirements.md]]
+- [Bolt 1 Requirements](202602141540-Bolt-1-requirements.md)

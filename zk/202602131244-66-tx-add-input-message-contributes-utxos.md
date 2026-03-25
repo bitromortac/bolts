@@ -21,10 +21,9 @@ essential for verifying the input is non-malleable.
 Tags: #protocol #message #transaction-construction
 
 ## References
-- Protocol:
-  [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
-- Mitigation: [[202602131224-liquidity-griefing-mitigation-protects-funds.md]]
+- Protocol: [Interactive construction](202602131261-interactive-transaction-construction-enables-collaboration.md)
+- Mitigation: [Griefing mitigation](202602131224-liquidity-griefing-mitigation-protects-funds.md)
 
 ## Backlinks
-- [[202602131246-68-tx-remove-input-message-modifies-proposal.md]]
-- [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
+- [68 Tx Remove Input Message Modifies Proposal](202602131246-68-tx-remove-input-message-modifies-proposal.md)
+- [Interactive Transaction Construction Enables Collaboration](202602131261-interactive-transaction-construction-enables-collaboration.md)

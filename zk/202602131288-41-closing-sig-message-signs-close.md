@@ -27,9 +27,9 @@ transactions being broadcastable.
 Tags: #protocol #message #channel-closing #fee-negotiation
 
 ## References
-- Responds to: [[202602131287-40-closing-complete-message-negotiates-close.md]]
-- Context: [[202602131281-mutual-close-allows-immediate-access.md]]
+- Responds to: [Closing complete](202602131287-40-closing-complete-message-negotiates-close.md)
+- Context: [Mutual close](202602131281-mutual-close-allows-immediate-access.md)
 
 ## Backlinks
-- [[202602131272-bolt-2-peer-protocol-manages-channels.md]]
-- [[202602131287-40-closing-complete-message-negotiates-close.md]]
+- [Bolt 2 Peer Protocol Manages Channels](202602131272-bolt-2-peer-protocol-manages-channels.md)
+- [40 Closing Complete Message Negotiates Close](202602131287-40-closing-complete-message-negotiates-close.md)

@@ -24,8 +24,8 @@ message, signifying acceptance of the channel parameters.
 Tags: #requirement #bolt-2 #channel-establishment #v1
 
 ## References
-- Defined in: [[202602131241-33-accept-channel-acknowledges-open.md]]
-- Logic: [[202602131227-open-parameters-propose-constraints.md]]
+- Defined in: [Accept channel](202602131241-33-accept-channel-acknowledges-open.md)
+- Logic: [Open parameters](202602131227-open-parameters-propose-constraints.md)
 
 ## Backlinks
-- [[202602131241-33-accept-channel-acknowledges-open.md]]
+- [33 Accept Channel Acknowledges Open](202602131241-33-accept-channel-acknowledges-open.md)

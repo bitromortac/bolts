@@ -20,17 +20,17 @@ failed without revealing the intermediate nodes.
 
 ## Malformed HTLCs
 If an onion packet cannot be parsed, the node sends
-[[202602131286-135-update-fail-malformed-htlc-reports-parsing-errors.md]] instead,
-which allows the upstream node to retry or fail the payment with a specific
-error code.
+[update_fail_malformed_htlc](202602131286-135-update-fail-malformed-htlc-reports-parsing-errors.md)
+instead, which allows the upstream node to retry or fail the payment with a
+specific error code.
 
 Tags: #protocol #message #htlc #error-handling
 
 ## References
-- Responds to: [[202602131275-128-update-add-htlc-proposes-payment.md]]
-- Constraints: [[202602141600-update-fail-htlc-requirements.md]]
+- Responds to: [Update add HTLC](202602131275-128-update-add-htlc-proposes-payment.md)
+- Constraints: [HTLC fail constraints](202602141600-update-fail-htlc-requirements.md)
 
 ## Backlinks
-- [[202602131200-Bolt-Defines-Layer-2-Protocol.md]]
-- [[202602131286-135-update-fail-malformed-htlc-reports-parsing-errors.md]]
-- [[202602141600-update-fail-htlc-requirements.md]]
+- [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)
+- [135 Update Fail Malformed Htlc Reports Parsing Errors](202602131286-135-update-fail-malformed-htlc-reports-parsing-errors.md)
+- [Update Fail Htlc Requirements](202602141600-update-fail-htlc-requirements.md)

@@ -19,8 +19,8 @@ channel is considered quiescent.
 Tags: #protocol #message #quiescence #state-machine
 
 ## References
-- Part of: [[202602131257-quiescence-freezes-channel-updates.md]]
+- Part of: [Quiescence protocol](202602131257-quiescence-freezes-channel-updates.md)
 
 ## Backlinks
-- [[202602131257-quiescence-freezes-channel-updates.md]]
-- [[202602141745-quiescence-requirements.md]]
+- [Quiescence Freezes Channel Updates](202602131257-quiescence-freezes-channel-updates.md)
+- [Quiescence Requirements](202602141745-quiescence-requirements.md)

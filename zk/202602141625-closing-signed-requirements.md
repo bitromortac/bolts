@@ -35,10 +35,10 @@ of fees.
 Tags: #requirement #bolt-2 #closing #lifecycle
 
 ## References
-- Defined in: [[202602131255-39-closing-signed-message-negotiates-fees.md]]
-- Logic: [[202602131260-channel-closure-methods-enforce-integrity.md]]
-- Preceded by: [[202602141620-shutdown-requirements.md]]
+- Defined in: [Closing signed message](202602131255-39-closing-signed-message-negotiates-fees.md)
+- Logic: [Closure methods](202602131260-channel-closure-methods-enforce-integrity.md)
+- Preceded by: [Shutdown requirements](202602141620-shutdown-requirements.md)
 
 ## Backlinks
-- [[202602131255-39-closing-signed-message-negotiates-fees.md]]
-- [[202602141530-Bolt-2-requirements.md]]
+- [39 Closing Signed Message Negotiates Fees](202602131255-39-closing-signed-message-negotiates-fees.md)
+- [Bolt 2 Requirements](202602141530-Bolt-2-requirements.md)

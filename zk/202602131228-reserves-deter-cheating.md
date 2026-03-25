@@ -15,7 +15,7 @@ total funding amount.
 Tags: #protocol #security #incentives #channel-management
 
 ## References
-- Used in: [[202602131258-67-tx-add-output-message-contributes-outputs.md]]
+- Used in: [Adding outputs](202602131258-67-tx-add-output-message-contributes-outputs.md)
 
 ## Backlinks
-- [[202602131258-67-tx-add-output-message-contributes-outputs.md]]
+- [67 Tx Add Output Message Contributes Outputs](202602131258-67-tx-add-output-message-contributes-outputs.md)

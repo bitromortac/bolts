@@ -21,13 +21,13 @@ by revealing the revocation key (per-commitment secret).
 Tags: #protocol #message #revocation #state-update
 
 ## References
-- Responds to: [[202602131274-132-commitment-signed-updates-state.md]]
-- Constraints: [[202602141615-revoke-and-ack-requirements.md]]
-- Part of: [[202602131245-normal-operation-uses-htlcs.md]]
+- Responds to: [Commitment signed](202602131274-132-commitment-signed-updates-state.md)
+- Constraints: [Revoke and ack constraints](202602141615-revoke-and-ack-requirements.md)
+- Part of: [Normal operation](202602131245-normal-operation-uses-htlcs.md)
 
 ## Backlinks
-- [[202602131218-per-commitment-secret-derives-keys.md]]
-- [[202602131245-normal-operation-uses-htlcs.md]]
-- [[202602131274-132-commitment-signed-updates-state.md]]
-- [[202602141610-commitment-signed-requirements.md]]
-- [[202602141615-revoke-and-ack-requirements.md]]
+- [Per Commitment Secret Derives Keys](202602131218-per-commitment-secret-derives-keys.md)
+- [Normal Operation Uses Htlcs](202602131245-normal-operation-uses-htlcs.md)
+- [132 Commitment Signed Updates State](202602131274-132-commitment-signed-updates-state.md)
+- [Commitment Signed Requirements](202602141610-commitment-signed-requirements.md)
+- [Revoke And Ack Requirements](202602141615-revoke-and-ack-requirements.md)

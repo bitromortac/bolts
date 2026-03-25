@@ -23,16 +23,18 @@ protocol extensions.
 - **Unknown Types:** MUST stop parsing and ignore any unknown even `type`
   identifiers (if specified by the context) or skip unknown odd identifiers.
 
-- **Test Vectors:** [[202602141715-bolt-1-tlv-test-vectors.md]] defines
-  the specific types (`tlv1`..`tlv4`) and scenarios used for verification.
+- **Test Vectors:** [TLV vectors](202602141715-bolt-1-tlv-test-vectors.md)
+  defines the specific types (`tlv1`..`tlv4`) and scenarios used for
+  verification.
 
 Tags: #requirement #bolt-1 #tlv #encoding
 
 ## References
-- Format Definition: [[202602131212-tlv-ensures-backward-compatibility.md]]
-- Base Protocol: [[202602131271-bolt-1-base-protocol-defines-messaging.md]]
-- Test Vectors: [[202602141715-bolt-1-tlv-test-vectors.md]]
+- Format Definition: [TLV definition](202602131212-tlv-ensures-backward-compatibility.md)
+- Base Protocol: [Base messaging](202602131271-bolt-1-base-protocol-defines-messaging.md)
+- Test Vectors: [Test vectors](202602141715-bolt-1-tlv-test-vectors.md)
 
 ## Backlinks
-- [[202602141540-Bolt-1-requirements.md]]
-- [[202602141710-bigsize-requirements.md]]
+- [Bolt 1 Requirements](202602141540-Bolt-1-requirements.md)
+- [Bigsize Requirements](202602141710-bigsize-requirements.md)
+- [Bolt 1 Tlv Test Vectors](202602141715-bolt-1-tlv-test-vectors.md)

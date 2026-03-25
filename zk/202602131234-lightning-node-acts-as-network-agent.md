@@ -14,8 +14,8 @@ A node can perform various roles in the context of a message or payment:
 Tags: #node #participant #network
 
 ## References
-- See related: [[202602131235-lightning-peer-facilitates-communication.md]]
+- See related: [Lightning peer](202602131235-lightning-peer-facilitates-communication.md)
 
 ## Backlinks
-- [[202602131200-Bolt-Defines-Layer-2-Protocol.md]]
-- [[202602131235-lightning-peer-facilitates-communication.md]]
+- [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)
+- [Lightning Peer Facilitates Communication](202602131235-lightning-peer-facilitates-communication.md)

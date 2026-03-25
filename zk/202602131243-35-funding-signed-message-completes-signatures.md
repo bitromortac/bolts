@@ -17,11 +17,11 @@ commitment state they can use to recover funds.
 Tags: #protocol #message #channel-establishment #v1
 
 ## References
-- Constraints: [[202602141515-funding-signed-requirements.md]]
-- Part of: [[202602131226-v1-workflow-locks-parameters.md]]
-- IDs: [[202602131220-channel-id-derivation-varies-by-version.md]]
-- Activation: [[202602131230-36-channel-ready-activates-operation.md]]
+- Constraints: [Funding signed constraints](202602141515-funding-signed-requirements.md)
+- Part of: [v1 establishment](202602131226-v1-workflow-locks-parameters.md)
+- IDs: [Channel ID derivation](202602131220-channel-id-derivation-varies-by-version.md)
+- Activation: [Channel ready](202602131230-36-channel-ready-activates-operation.md)
 
 ## Backlinks
-- [[202602131226-v1-workflow-locks-parameters.md]]
-- [[202602141515-funding-signed-requirements.md]]
+- [V1 Workflow Locks Parameters](202602131226-v1-workflow-locks-parameters.md)
+- [Funding Signed Requirements](202602141515-funding-signed-requirements.md)

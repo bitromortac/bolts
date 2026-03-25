@@ -17,10 +17,10 @@ entire path settles, or it fails.
 Tags: #concept #payment #security #script
 
 ## References
-- Used in: [[202602131204-forwarding-removes-intermediary-trust.md]]
-- Implemented by: [[202602131275-128-update-add-htlc-proposes-payment.md]]
+- Used in: [Forwarding logic](202602131204-forwarding-removes-intermediary-trust.md)
+- Implemented by: [Update add HTLC](202602131275-128-update-add-htlc-proposes-payment.md)
 
 ## Backlinks
-- [[202602131203-conditional-payments-connect-networks.md]]
-- [[202602131204-forwarding-removes-intermediary-trust.md]]
-- [[202602131207-commitment-tx-represents-channel-state.md]]
+- [Conditional Payments Connect Networks](202602131203-conditional-payments-connect-networks.md)
+- [Forwarding Removes Intermediary Trust](202602131204-forwarding-removes-intermediary-trust.md)
+- [Commitment Tx Represents Channel State](202602131207-commitment-tx-represents-channel-state.md)

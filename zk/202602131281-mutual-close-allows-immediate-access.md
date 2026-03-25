@@ -17,10 +17,10 @@ without waiting for time-locks.
 Tags: #protocol #channel-closing #mutual-close
 
 ## References
-- Initiated by: [[202602131267-38-shutdown-message-initiates-channel-close.md]]
-- Uses: [[202602131255-39-closing-signed-message-negotiates-fees.md]]
+- Initiated by: [Shutdown message](202602131267-38-shutdown-message-initiates-channel-close.md)
+- Uses: [Closing signed](202602131255-39-closing-signed-message-negotiates-fees.md)
 
 ## Backlinks
-- [[202602131255-39-closing-signed-message-negotiates-fees.md]]
-- [[202602131260-channel-closure-methods-enforce-integrity.md]]
-- [[202602131288-41-closing-sig-message-signs-close.md]]
+- [39 Closing Signed Message Negotiates Fees](202602131255-39-closing-signed-message-negotiates-fees.md)
+- [Channel Closure Methods Enforce Integrity](202602131260-channel-closure-methods-enforce-integrity.md)
+- [41 Closing Sig Message Signs Close](202602131288-41-closing-sig-message-signs-close.md)

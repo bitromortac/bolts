@@ -17,8 +17,8 @@ inputs.
 Tags: #protocol #message #transaction-construction
 
 ## References
-- Protocol: [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
-- Addition: [[202602131258-67-tx-add-output-message-contributes-outputs.md]]
+- Protocol: [Interactive construction](202602131261-interactive-transaction-construction-enables-collaboration.md)
+- Addition: [Adding outputs](202602131258-67-tx-add-output-message-contributes-outputs.md)
 
 ## Backlinks
-- [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
+- [Interactive Transaction Construction Enables Collaboration](202602131261-interactive-transaction-construction-enables-collaboration.md)

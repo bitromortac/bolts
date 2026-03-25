@@ -22,10 +22,10 @@ outgoing HTLC if it is forwarding.
 Tags: #protocol #message #htlc #payment
 
 ## References
-- Constraints: [[202602141555-update-fulfill-htlc-requirements.md]]
-- Responds to: [[202602131275-128-update-add-htlc-proposes-payment.md]]
-- Part of: [[202602131245-normal-operation-uses-htlcs.md]]
+- Constraints: [HTLC fulfill constraints](202602141555-update-fulfill-htlc-requirements.md)
+- Responds to: [Update add HTLC](202602131275-128-update-add-htlc-proposes-payment.md)
+- Part of: [Normal operation](202602131245-normal-operation-uses-htlcs.md)
 
 ## Backlinks
-- [[202602131200-Bolt-Defines-Layer-2-Protocol.md]]
-- [[202602141555-update-fulfill-htlc-requirements.md]]
+- [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)
+- [Update Fulfill Htlc Requirements](202602141555-update-fulfill-htlc-requirements.md)

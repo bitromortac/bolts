@@ -23,14 +23,14 @@ It initiates the process of transferring value across the channel.
 Tags: #protocol #message #htlc #payment
 
 ## References
-- Part of: [[202602131245-normal-operation-uses-htlcs.md]]
-- Constraints: [[202602141550-update-add-htlc-requirements.md]]
-- Uses: [[202602131206-invoices-encode-payment-purpose.md]] (payment hash)
+- Part of: [Normal operation](202602131245-normal-operation-uses-htlcs.md)
+- Constraints: [HTLC add constraints](202602141550-update-add-htlc-requirements.md)
+- Uses: [Invoices](202602131206-invoices-encode-payment-purpose.md) (payment hash)
 
 ## Backlinks
-- [[202602131209-htlc-enables-trustless-payments.md]]
-- [[202602131245-normal-operation-uses-htlcs.md]]
-- [[202602131265-130-update-fulfill-htlc-supplies-preimage.md]]
-- [[202602131266-131-update-fail-htlc-reports-failure.md]]
-- [[202602131285-onion-routing-ensures-privacy.md]]
-- [[202602141550-update-add-htlc-requirements.md]]
+- [Htlc Enables Trustless Payments](202602131209-htlc-enables-trustless-payments.md)
+- [Normal Operation Uses Htlcs](202602131245-normal-operation-uses-htlcs.md)
+- [130 Update Fulfill Htlc Supplies Preimage](202602131265-130-update-fulfill-htlc-supplies-preimage.md)
+- [131 Update Fail Htlc Reports Failure](202602131266-131-update-fail-htlc-reports-failure.md)
+- [Onion Routing Ensures Privacy](202602131285-onion-routing-ensures-privacy.md)
+- [Update Add Htlc Requirements](202602141550-update-add-htlc-requirements.md)

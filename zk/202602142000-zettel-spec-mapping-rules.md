@@ -30,4 +30,7 @@ specific structural and semantic rules must be followed when creating Zettels.
 Tags: #zettelkasten #rules #mapping #best-practices
 
 ## References
-- Parent: [[202602131200-Bolt-Defines-Layer-2-Protocol.md]]
+- Parent: [Layer 2 protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)
+
+## Backlinks
+- [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)

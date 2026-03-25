@@ -2,7 +2,7 @@
 
 The `channel_ready` message (Type 36) indicates that the funding transaction
 has reached sufficient depth on-chain. Once both nodes have exchanged this
-message, the channel enters [[202602131245-normal-operation-uses-htlcs.md]].
+message, the channel enters [normal operation](202602131245-normal-operation-uses-htlcs.md).
 
 ## Format
 - `channel_id`: `channel_id`
@@ -24,13 +24,13 @@ establishment phase and can now be used for routing payments.
 Tags: #protocol #message #lifecycle #activation
 
 ## References
-- Constraints: [[202602141520-channel-ready-requirements.md]]
-- Part of: [[202602131226-v1-workflow-locks-parameters.md]]
-- Part of: [[202602131262-channel-establishment-v2-supports-collaboration.md]]
+- Constraints: [Channel ready requirements](202602141520-channel-ready-requirements.md)
+- Part of: [v1 establishment](202602131226-v1-workflow-locks-parameters.md)
+- Part of: [v2 establishment](202602131262-channel-establishment-v2-supports-collaboration.md)
 
 ## Backlinks
-- [[202602131226-v1-workflow-locks-parameters.md]]
-- [[202602131243-35-funding-signed-message-completes-signatures.md]]
-- [[202602131245-normal-operation-uses-htlcs.md]]
-- [[202602131262-channel-establishment-v2-supports-collaboration.md]]
-- [[202602141520-channel-ready-requirements.md]]
+- [V1 Workflow Locks Parameters](202602131226-v1-workflow-locks-parameters.md)
+- [35 Funding Signed Message Completes Signatures](202602131243-35-funding-signed-message-completes-signatures.md)
+- [Normal Operation Uses Htlcs](202602131245-normal-operation-uses-htlcs.md)
+- [Channel Establishment V2 Supports Collaboration](202602131262-channel-establishment-v2-supports-collaboration.md)
+- [Channel Ready Requirements](202602141520-channel-ready-requirements.md)

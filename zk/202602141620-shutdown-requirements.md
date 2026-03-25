@@ -34,10 +34,10 @@ avoids complex edge cases during closing negotiation.
 Tags: #requirement #bolt-2 #closing #lifecycle
 
 ## References
-- Defined in: [[202602131267-38-shutdown-message-initiates-channel-close.md]]
-- Logic: [[202602131260-channel-closure-methods-enforce-integrity.md]]
+- Defined in: [Shutdown message](202602131267-38-shutdown-message-initiates-channel-close.md)
+- Logic: [Closure methods](202602131260-channel-closure-methods-enforce-integrity.md)
 
 ## Backlinks
-- [[202602131267-38-shutdown-message-initiates-channel-close.md]]
-- [[202602141530-Bolt-2-requirements.md]]
-- [[202602141625-closing-signed-requirements.md]]
+- [38 Shutdown Message Initiates Channel Close](202602131267-38-shutdown-message-initiates-channel-close.md)
+- [Bolt 2 Requirements](202602141530-Bolt-2-requirements.md)
+- [Closing Signed Requirements](202602141625-closing-signed-requirements.md)

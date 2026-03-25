@@ -19,11 +19,11 @@ negotiation for every minor change.
 Tags: #protocol #extensibility #versioning
 
 ## References
-- Applied in: [[202602131271-bolt-1-base-protocol-defines-messaging.md]]
-- Applied in: [[202602131212-tlv-ensures-backward-compatibility.md]]
+- Applied in: [Base messaging](202602131271-bolt-1-base-protocol-defines-messaging.md)
+- Applied in: [TLV format](202602131212-tlv-ensures-backward-compatibility.md)
 
 ## Backlinks
-- [[202602131212-tlv-ensures-backward-compatibility.md]]
-- [[202602131238-16-init-message-reveals-features.md]]
-- [[202602131271-bolt-1-base-protocol-defines-messaging.md]]
-- [[202602141700-bolt-1-message-requirements.md]]
+- [Tlv Ensures Backward Compatibility](202602131212-tlv-ensures-backward-compatibility.md)
+- [16 Init Message Reveals Features](202602131238-16-init-message-reveals-features.md)
+- [Bolt 1 Base Protocol Defines Messaging](202602131271-bolt-1-base-protocol-defines-messaging.md)
+- [Bolt 1 Message Requirements](202602141700-bolt-1-message-requirements.md)

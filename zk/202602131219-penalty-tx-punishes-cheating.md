@@ -23,11 +23,10 @@ requiring a trusted third party.
 Tags: #security #lightning-network #on-chain #dispute-resolution
 
 ## References
-- Key Derivations: [[202602131218-per-commitment-secret-derives-keys.md]]
-- Revocation Logic: [[202602131223-revocation-key-enforces-state.md]]
-- Commitment Structure:
-  [[202602131207-commitment-tx-represents-channel-state.md]]
+- Key Derivations: [Per-commitment secrets](202602131218-per-commitment-secret-derives-keys.md)
+- Revocation Logic: [Revocation key](202602131223-revocation-key-enforces-state.md)
+- Commitment Structure: [Commitment transaction](202602131207-commitment-tx-represents-channel-state.md)
 
 ## Backlinks
-- [[202602131223-revocation-key-enforces-state.md]]
-- [[202602131260-channel-closure-methods-enforce-integrity.md]]
+- [Revocation Key Enforces State](202602131223-revocation-key-enforces-state.md)
+- [Channel Closure Methods Enforce Integrity](202602131260-channel-closure-methods-enforce-integrity.md)

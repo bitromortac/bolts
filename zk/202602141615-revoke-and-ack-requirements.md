@@ -28,10 +28,10 @@ peers have converged on the same state before proceeding with further updates.
 Tags: #requirement #bolt-2 #revocation #operation
 
 ## References
-- Defined in: [[202602131276-133-revoke-and-ack-syncs-state.md]]
-- Logic: [[202602131245-normal-operation-uses-htlcs.md]]
-- Responds to: [[202602131274-132-commitment-signed-updates-state.md]]
+- Defined in: [Revoke and ack](202602131276-133-revoke-and-ack-syncs-state.md)
+- Logic: [Normal operation](202602131245-normal-operation-uses-htlcs.md)
+- Responds to: [Commitment message](202602131274-132-commitment-signed-updates-state.md)
 
 ## Backlinks
-- [[202602131276-133-revoke-and-ack-syncs-state.md]]
-- [[202602141530-Bolt-2-requirements.md]]
+- [133 Revoke And Ack Syncs State](202602131276-133-revoke-and-ack-syncs-state.md)
+- [Bolt 2 Requirements](202602141530-Bolt-2-requirements.md)

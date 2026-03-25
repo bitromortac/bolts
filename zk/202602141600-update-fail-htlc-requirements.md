@@ -20,9 +20,9 @@ The `update_fail_htlc` message (Type 131) is used to fail an existing HTLC.
 Tags: #requirement #bolt-2 #htlc #operation
 
 ## References
-- Defined in: [[202602131266-131-update-fail-htlc-reports-failure.md]]
-- Logic: [[202602131245-normal-operation-uses-htlcs.md]]
+- Defined in: [HTLC fail](202602131266-131-update-fail-htlc-reports-failure.md)
+- Logic: [Normal operation](202602131245-normal-operation-uses-htlcs.md)
 
 ## Backlinks
-- [[202602131266-131-update-fail-htlc-reports-failure.md]]
-- [[202602141530-Bolt-2-requirements.md]]
+- [131 Update Fail Htlc Reports Failure](202602131266-131-update-fail-htlc-reports-failure.md)
+- [Bolt 2 Requirements](202602141530-Bolt-2-requirements.md)

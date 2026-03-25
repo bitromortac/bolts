@@ -33,11 +33,11 @@ ensures linkability even before the responder's basepoints are exchanged.
 Tags: #requirement #bolt-2 #dual-funding #establishment
 
 ## References
-- Defined in: [[202602131263-64-open-channel2-message-proposes-dual-funding.md]]
-- Protocol: [[202602131262-channel-establishment-v2-supports-collaboration.md]]
-- Logic: [[202602131227-open-parameters-propose-constraints.md]]
+- Defined in: [Open channel v2](202602131263-64-open-channel2-message-proposes-dual-funding.md)
+- Protocol: [Channel v2 establishment](202602131262-channel-establishment-v2-supports-collaboration.md)
+- Logic: [Open parameters](202602131227-open-parameters-propose-constraints.md)
 
 ## Backlinks
-- [[202602131263-64-open-channel2-message-proposes-dual-funding.md]]
-- [[202602141530-Bolt-2-requirements.md]]
-- [[202602141725-accept-channel2-requirements.md]]
+- [64 Open Channel2 Message Proposes Dual Funding](202602131263-64-open-channel2-message-proposes-dual-funding.md)
+- [Bolt 2 Requirements](202602141530-Bolt-2-requirements.md)
+- [Accept Channel2 Requirements](202602141725-accept-channel2-requirements.md)

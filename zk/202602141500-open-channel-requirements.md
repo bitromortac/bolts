@@ -27,8 +27,8 @@ but only after authentication is complete.
 Tags: #requirement #bolt-2 #channel-establishment #v1
 
 ## References
-- Defined in: [[202602131273-32-open-channel-message-proposes-parameters.md]]
-- Constraint Logic: [[202602131227-open-parameters-propose-constraints.md]]
+- Defined in: [Open channel message](202602131273-32-open-channel-message-proposes-parameters.md)
+- Constraint Logic: [Open parameters](202602131227-open-parameters-propose-constraints.md)
 
 ## Backlinks
-- [[202602131273-32-open-channel-message-proposes-parameters.md]]
+- [32 Open Channel Message Proposes Parameters](202602131273-32-open-channel-message-proposes-parameters.md)

@@ -23,11 +23,10 @@ transaction is signed.
 Tags: #protocol #message #transaction-construction #signing
 
 ## References
-- Ordering: [[202602131225-signing-order-prevents-deadlocks.md]]
-- Protocol:
-  [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
+- Ordering: [Signing order](202602131225-signing-order-prevents-deadlocks.md)
+- Protocol: [Interactive construction](202602131261-interactive-transaction-construction-enables-collaboration.md)
 
 ## Backlinks
-- [[202602131225-signing-order-prevents-deadlocks.md]]
-- [[202602131248-70-tx-complete-message-concludes-contributions.md]]
-- [[202602131262-channel-establishment-v2-supports-collaboration.md]]
+- [Signing Order Prevents Deadlocks](202602131225-signing-order-prevents-deadlocks.md)
+- [70 Tx Complete Message Concludes Contributions](202602131248-70-tx-complete-message-concludes-contributions.md)
+- [Channel Establishment V2 Supports Collaboration](202602131262-channel-establishment-v2-supports-collaboration.md)

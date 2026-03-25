@@ -23,13 +23,13 @@ outstanding updates on the peer.
 Tags: #protocol #message #channel-closing #lifecycle
 
 ## References
-- Constraints: [[202602141620-shutdown-requirements.md]]
-- Parent: [[202602131272-bolt-2-peer-protocol-manages-channels.md]]
+- Constraints: [Shutdown constraints](202602141620-shutdown-requirements.md)
+- Parent: [Peer protocol](202602131272-bolt-2-peer-protocol-manages-channels.md)
 
 ## Backlinks
-- [[202602131255-39-closing-signed-message-negotiates-fees.md]]
-- [[202602131260-channel-closure-methods-enforce-integrity.md]]
-- [[202602131272-bolt-2-peer-protocol-manages-channels.md]]
-- [[202602131281-mutual-close-allows-immediate-access.md]]
-- [[202602131287-40-closing-complete-message-negotiates-close.md]]
-- [[202602141620-shutdown-requirements.md]]
+- [39 Closing Signed Message Negotiates Fees](202602131255-39-closing-signed-message-negotiates-fees.md)
+- [Channel Closure Methods Enforce Integrity](202602131260-channel-closure-methods-enforce-integrity.md)
+- [Bolt 2 Peer Protocol Manages Channels](202602131272-bolt-2-peer-protocol-manages-channels.md)
+- [Mutual Close Allows Immediate Access](202602131281-mutual-close-allows-immediate-access.md)
+- [40 Closing Complete Message Negotiates Close](202602131287-40-closing-complete-message-negotiates-close.md)
+- [Shutdown Requirements](202602141620-shutdown-requirements.md)

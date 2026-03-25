@@ -26,8 +26,8 @@ logical cases:
 Tags: #requirement #serialization #bigsize #test-vector
 
 ## References
-- Defined in: [[202602131216-bigsize-optimizes-integer-storage.md]]
-- Used for: [[202602141705-bolt-1-tlv-requirements.md]]
+- Defined in: [BigSize encoding](202602131216-bigsize-optimizes-integer-storage.md)
+- Used for: [BOLT #1 TLV requirements](202602141705-bolt-1-tlv-requirements.md)
 
 ## Backlinks
-- [[202602131216-bigsize-optimizes-integer-storage.md]]
+- [Bigsize Optimizes Integer Storage](202602131216-bigsize-optimizes-integer-storage.md)

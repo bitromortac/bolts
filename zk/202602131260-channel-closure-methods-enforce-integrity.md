@@ -21,12 +21,12 @@ attempts using a penalty transaction.
 Tags: #channel-lifecycle #on-chain #security #dispute-resolution
 
 ## References
-- Mutual Protocol: [[202602131281-mutual-close-allows-immediate-access.md]]
-- Force Protocol: [[202602131267-38-shutdown-message-initiates-channel-close.md]]
-- Penalty Mechanism: [[202602131219-penalty-tx-punishes-cheating.md]]
+- Mutual Protocol: [Mutual close](202602131281-mutual-close-allows-immediate-access.md)
+- Force Protocol: [Shutdown initiation](202602131267-38-shutdown-message-initiates-channel-close.md)
+- Penalty Mechanism: [Penalty transaction](202602131219-penalty-tx-punishes-cheating.md)
 
 ## Backlinks
-- [[202602131200-Bolt-Defines-Layer-2-Protocol.md]]
-- [[202602131272-bolt-2-peer-protocol-manages-channels.md]]
-- [[202602141620-shutdown-requirements.md]]
-- [[202602141625-closing-signed-requirements.md]]
+- [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)
+- [Bolt 2 Peer Protocol Manages Channels](202602131272-bolt-2-peer-protocol-manages-channels.md)
+- [Shutdown Requirements](202602141620-shutdown-requirements.md)
+- [Closing Signed Requirements](202602141625-closing-signed-requirements.md)

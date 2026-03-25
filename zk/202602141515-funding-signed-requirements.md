@@ -23,8 +23,8 @@ initial commitment state.
 Tags: #requirement #bolt-2 #channel-establishment #v1
 
 ## References
-- Defined in: [[202602131243-35-funding-signed-message-completes-signatures.md]]
-- Workflow: [[202602131226-v1-workflow-locks-parameters.md]]
+- Defined in: [Funding signed](202602131243-35-funding-signed-message-completes-signatures.md)
+- Workflow: [v1 establishment](202602131226-v1-workflow-locks-parameters.md)
 
 ## Backlinks
-- [[202602131243-35-funding-signed-message-completes-signatures.md]]
+- [35 Funding Signed Message Completes Signatures](202602131243-35-funding-signed-message-completes-signatures.md)

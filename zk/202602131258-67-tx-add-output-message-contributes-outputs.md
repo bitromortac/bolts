@@ -21,11 +21,10 @@ rules.
 Tags: #protocol #message #transaction-construction
 
 ## References
-- Protocol:
-  [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
-- Dust Limit: [[202602131228-reserves-deter-cheating.md]]
+- Protocol: [Interactive construction](202602131261-interactive-transaction-construction-enables-collaboration.md)
+- Dust Limit: [Deterring cheating](202602131228-reserves-deter-cheating.md)
 
 ## Backlinks
-- [[202602131228-reserves-deter-cheating.md]]
-- [[202602131247-69-tx-remove-output-message-modifies-proposal.md]]
-- [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
+- [Reserves Deter Cheating](202602131228-reserves-deter-cheating.md)
+- [69 Tx Remove Output Message Modifies Proposal](202602131247-69-tx-remove-output-message-modifies-proposal.md)
+- [Interactive Transaction Construction Enables Collaboration](202602131261-interactive-transaction-construction-enables-collaboration.md)

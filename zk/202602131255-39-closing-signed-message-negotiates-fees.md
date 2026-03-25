@@ -22,11 +22,11 @@ transaction has sufficient fees to propagate and confirm on the network.
 Tags: #protocol #message #closure #fees
 
 ## References
-- Context: [[202602131281-mutual-close-allows-immediate-access.md]]
-- Constraints: [[202602141625-closing-signed-requirements.md]]
-- Initiation: [[202602131267-38-shutdown-message-initiates-channel-close.md]]
+- Context: [Mutual close](202602131281-mutual-close-allows-immediate-access.md)
+- Constraints: [Closing signed constraints](202602141625-closing-signed-requirements.md)
+- Initiation: [Shutdown message](202602131267-38-shutdown-message-initiates-channel-close.md)
 
 ## Backlinks
-- [[202602131272-bolt-2-peer-protocol-manages-channels.md]]
-- [[202602131281-mutual-close-allows-immediate-access.md]]
-- [[202602141625-closing-signed-requirements.md]]
+- [Bolt 2 Peer Protocol Manages Channels](202602131272-bolt-2-peer-protocol-manages-channels.md)
+- [Mutual Close Allows Immediate Access](202602131281-mutual-close-allows-immediate-access.md)
+- [Closing Signed Requirements](202602141625-closing-signed-requirements.md)

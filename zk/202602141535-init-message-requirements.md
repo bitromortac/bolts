@@ -36,8 +36,8 @@ Lightning Network protocol.
 Tags: #requirement #bolt-1 #messaging
 
 ## References
-- Defined in: [[202602131238-16-init-message-reveals-features.md]]
-- Protocol: [[202602131271-bolt-1-base-protocol-defines-messaging.md]]
+- Defined in: [Init message](202602131238-16-init-message-reveals-features.md)
+- Protocol: [Base messaging](202602131271-bolt-1-base-protocol-defines-messaging.md)
 
 ## Backlinks
-- [[202602141540-Bolt-1-requirements.md]]
+- [Bolt 1 Requirements](202602141540-Bolt-1-requirements.md)

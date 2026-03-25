@@ -7,7 +7,7 @@ funds.
 
 ## Interactive Construction
 This message triggers the
-[[202602131261-interactive-transaction-construction-enables-collaboration.md]]
+[interactive construction](202602131261-interactive-transaction-construction-enables-collaboration.md)
 protocol. The opener specifies the `funding_feerate_perkw` and
 `commitment_feerate_perkw` to ensure the resulting transaction is valid and
 propagates. The message also introduces the `locktime` field, allowing for
@@ -43,12 +43,12 @@ time-locked funding transactions.
 Tags: #protocol #message #channel-establishment #v2
 
 ## References
-- Initiates: [[202602131262-channel-establishment-v2-supports-collaboration.md]]
-- Constraints: [[202602141720-open-channel2-requirements.md]]
-- Response: [[202602131264-65-accept-channel2-acknowledges-dual-funding.md]]
+- Initiates: [Channel v2 establishment](202602131262-channel-establishment-v2-supports-collaboration.md)
+- Constraints: [Open channel v2 requirements](202602141720-open-channel2-requirements.md)
+- Response: [Accept channel v2](202602131264-65-accept-channel2-acknowledges-dual-funding.md)
 
 ## Backlinks
-- [[202602131222-dual-funded-establishment-allows-collaboration.md]]
-- [[202602131262-channel-establishment-v2-supports-collaboration.md]]
-- [[202602131264-65-accept-channel2-acknowledges-dual-funding.md]]
-- [[202602141720-open-channel2-requirements.md]]
+- [Dual Funded Establishment Allows Collaboration](202602131222-dual-funded-establishment-allows-collaboration.md)
+- [Channel Establishment V2 Supports Collaboration](202602131262-channel-establishment-v2-supports-collaboration.md)
+- [65 Accept Channel2 Acknowledges Dual Funding](202602131264-65-accept-channel2-acknowledges-dual-funding.md)
+- [Open Channel2 Requirements](202602141720-open-channel2-requirements.md)

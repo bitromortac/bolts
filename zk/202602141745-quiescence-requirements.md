@@ -28,8 +28,8 @@ updates.
 Tags: #requirement #bolt-2 #quiescence #protocol
 
 ## References
-- Defined in: [[202602131284-02-stfu-initiates-quiescence.md]]
-- Logic: [[202602131257-quiescence-freezes-channel-updates.md]]
+- Defined in: [STFU message](202602131284-02-stfu-initiates-quiescence.md)
+- Logic: [Quiescence protocol](202602131257-quiescence-freezes-channel-updates.md)
 
 ## Backlinks
-- [[202602141530-Bolt-2-requirements.md]]
+- [Bolt 2 Requirements](202602141530-Bolt-2-requirements.md)

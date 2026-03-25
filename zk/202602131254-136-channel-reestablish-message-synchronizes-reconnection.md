@@ -41,8 +41,8 @@ Peers exchange their expected commitment and revocation numbers.
 Tags: #protocol #message #reconnection #state-sync #recovery
 
 ## References
-- Numbers defined in: [[202602131214-commitment-number-tracks-updates.md]]
-- Keys derived in: [[202602131218-per-commitment-secret-derives-keys.md]]
+- Numbers defined in: [Commitment numbers](202602131214-commitment-number-tracks-updates.md)
+- Keys derived in: [Per-commitment secrets](202602131218-per-commitment-secret-derives-keys.md)
 
 ## Backlinks
-- [[202602131272-bolt-2-peer-protocol-manages-channels.md]]
+- [Bolt 2 Peer Protocol Manages Channels](202602131272-bolt-2-peer-protocol-manages-channels.md)

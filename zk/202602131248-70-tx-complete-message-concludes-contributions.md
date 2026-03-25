@@ -16,9 +16,8 @@ proceed to the next phase of the channel establishment or RBF update.
 Tags: #protocol #message #transaction-construction
 
 ## References
-- Protocol:
-  [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
-- Next: [[202602131249-71-tx-signatures-message-exchanges-witnesses.md]]
+- Protocol: [Interactive construction](202602131261-interactive-transaction-construction-enables-collaboration.md)
+- Next: [Witness exchange](202602131249-71-tx-signatures-message-exchanges-witnesses.md)
 
 ## Backlinks
-- [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
+- [Interactive Transaction Construction Enables Collaboration](202602131261-interactive-transaction-construction-enables-collaboration.md)

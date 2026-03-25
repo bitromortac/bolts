@@ -17,9 +17,8 @@ even if they result in a single funded transaction.
 Tags: #protocol #transaction #workflow
 
 ## References
-- Implementation details:
-  [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
+- Implementation details: [Interactive construction](202602131261-interactive-transaction-construction-enables-collaboration.md)
 
 ## Backlinks
-- [[202602131222-dual-funded-establishment-allows-collaboration.md]]
-- [[202602131251-73-tx-ack-rbf-message-accepts-fee-increase.md]]
+- [Dual Funded Establishment Allows Collaboration](202602131222-dual-funded-establishment-allows-collaboration.md)
+- [73 Tx Ack Rbf Message Accepts Fee Increase](202602131251-73-tx-ack-rbf-message-accepts-fee-increase.md)

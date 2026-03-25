@@ -18,10 +18,10 @@ a single byte `0x00`, not as a `u16` with value 0.
 Tags: #serialization #encoding #bigsize
 
 ## References
-- Used in: [[202602131212-tlv-ensures-backward-compatibility.md]]
-- Requirements: [[202602141710-bigsize-requirements.md]]
+- Used in: [TLV format](202602131212-tlv-ensures-backward-compatibility.md)
+- Requirements: [BigSize constraints](202602141710-bigsize-requirements.md)
 
 ## Backlinks
-- [[202602131212-tlv-ensures-backward-compatibility.md]]
-- [[202602131271-bolt-1-base-protocol-defines-messaging.md]]
-- [[202602141710-bigsize-requirements.md]]
+- [Tlv Ensures Backward Compatibility](202602131212-tlv-ensures-backward-compatibility.md)
+- [Bolt 1 Base Protocol Defines Messaging](202602131271-bolt-1-base-protocol-defines-messaging.md)
+- [Bigsize Requirements](202602141710-bigsize-requirements.md)

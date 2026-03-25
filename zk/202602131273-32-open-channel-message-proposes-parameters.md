@@ -45,14 +45,14 @@ is announced to the network.
 Tags: #protocol #message #channel-establishment #v1
 
 ## References
-- Workflow: [[202602131226-v1-workflow-locks-parameters.md]]
-- Parameters: [[202602131227-open-parameters-propose-constraints.md]]
-- Constraints: [[202602141500-open-channel-requirements.md]]
-- Response: [[202602131241-33-accept-channel-acknowledges-open.md]]
+- Workflow: [v1 establishment](202602131226-v1-workflow-locks-parameters.md)
+- Parameters: [Open parameters](202602131227-open-parameters-propose-constraints.md)
+- Constraints: [Open channel constraints](202602141500-open-channel-requirements.md)
+- Response: [Accept channel](202602131241-33-accept-channel-acknowledges-open.md)
 
 ## Backlinks
-- [[202602131226-v1-workflow-locks-parameters.md]]
-- [[202602131227-open-parameters-propose-constraints.md]]
-- [[202602131241-33-accept-channel-acknowledges-open.md]]
-- [[202602131259-channel-id-uniquely-identifies-channels.md]]
-- [[202602141500-open-channel-requirements.md]]
+- [V1 Workflow Locks Parameters](202602131226-v1-workflow-locks-parameters.md)
+- [Open Parameters Propose Constraints](202602131227-open-parameters-propose-constraints.md)
+- [33 Accept Channel Acknowledges Open](202602131241-33-accept-channel-acknowledges-open.md)
+- [Channel Id Uniquely Identifies Channels](202602131259-channel-id-uniquely-identifies-channels.md)
+- [Open Channel Requirements](202602141500-open-channel-requirements.md)

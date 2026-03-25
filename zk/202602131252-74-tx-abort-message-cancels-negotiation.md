@@ -19,10 +19,9 @@ the inputs are spent elsewhere.
 Tags: #protocol #message #transaction-construction #error-handling
 
 ## References
-- Logic: [[202602131231-abort-logic-cancels-negotiation.md]]
-- Protocol:
-  [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
+- Logic: [Abort logic](202602131231-abort-logic-cancels-negotiation.md)
+- Protocol: [Interactive construction](202602131261-interactive-transaction-construction-enables-collaboration.md)
 
 ## Backlinks
-- [[202602131231-abort-logic-cancels-negotiation.md]]
-- [[202602131272-bolt-2-peer-protocol-manages-channels.md]]
+- [Abort Logic Cancels Negotiation](202602131231-abort-logic-cancels-negotiation.md)
+- [Bolt 2 Peer Protocol Manages Channels](202602131272-bolt-2-peer-protocol-manages-channels.md)

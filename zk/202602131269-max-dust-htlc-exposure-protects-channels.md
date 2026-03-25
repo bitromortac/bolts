@@ -19,7 +19,7 @@ restricts the total value of outstanding dust HTLCs.
 Tags: #protocol #security #htlc #dust-limit
 
 ## References
-- Protects against: [[202602131245-normal-operation-uses-htlcs.md]]
+- Protects against: [Normal operation](202602131245-normal-operation-uses-htlcs.md)
 
 ## Backlinks
-- [[202602131245-normal-operation-uses-htlcs.md]]
+- [Normal Operation Uses Htlcs](202602131245-normal-operation-uses-htlcs.md)

@@ -22,8 +22,8 @@ outpoint and a signature for the responder's initial commitment transaction.
 Tags: #requirement #bolt-2 #channel-establishment #v1
 
 ## References
-- Defined in: [[202602131242-34-funding-created-message-identifies-outpoint.md]]
-- Workflow: [[202602131226-v1-workflow-locks-parameters.md]]
+- Defined in: [Funding created](202602131242-34-funding-created-message-identifies-outpoint.md)
+- Workflow: [v1 establishment](202602131226-v1-workflow-locks-parameters.md)
 
 ## Backlinks
-- [[202602131242-34-funding-created-message-identifies-outpoint.md]]
+- [34 Funding Created Message Identifies Outpoint](202602131242-34-funding-created-message-identifies-outpoint.md)

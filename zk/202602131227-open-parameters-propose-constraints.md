@@ -17,11 +17,11 @@ The initiator proposes values in `open_channel`. The responder accepts them in
 Tags: #protocol #negotiation #channel-establishment
 
 ## References
-- Used in: [[202602131226-v1-workflow-locks-parameters.md]]
-- Defined by: [[202602131273-32-open-channel-message-proposes-parameters.md]]
+- Used in: [v1 establishment](202602131226-v1-workflow-locks-parameters.md)
+- Defined by: [Open channel message](202602131273-32-open-channel-message-proposes-parameters.md)
 
 ## Backlinks
-- [[202602131273-32-open-channel-message-proposes-parameters.md]]
-- [[202602141500-open-channel-requirements.md]]
-- [[202602141505-accept-channel-requirements.md]]
-- [[202602141720-open-channel2-requirements.md]]
+- [32 Open Channel Message Proposes Parameters](202602131273-32-open-channel-message-proposes-parameters.md)
+- [Open Channel Requirements](202602141500-open-channel-requirements.md)
+- [Accept Channel Requirements](202602141505-accept-channel-requirements.md)
+- [Open Channel2 Requirements](202602141720-open-channel2-requirements.md)

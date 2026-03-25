@@ -17,9 +17,8 @@ ID before removing the input from the provisional transaction set.
 Tags: #protocol #message #transaction-construction
 
 ## References
-- Protocol:
-  [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
-- Addition: [[202602131244-66-tx-add-input-message-contributes-utxos.md]]
+- Protocol: [Interactive construction](202602131261-interactive-transaction-construction-enables-collaboration.md)
+- Addition: [Adding inputs](202602131244-66-tx-add-input-message-contributes-utxos.md)
 
 ## Backlinks
-- [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
+- [Interactive Transaction Construction Enables Collaboration](202602131261-interactive-transaction-construction-enables-collaboration.md)

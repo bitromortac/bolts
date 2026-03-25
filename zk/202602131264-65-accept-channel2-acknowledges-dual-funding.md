@@ -43,11 +43,11 @@ the funding transaction is built.
 Tags: #protocol #message #channel-establishment #v2
 
 ## References
-- Responds to: [[202602131263-64-open-channel2-message-proposes-dual-funding.md]]
-- Constraints: [[202602141725-accept-channel2-requirements.md]]
-- Part of: [[202602131262-channel-establishment-v2-supports-collaboration.md]]
+- Responds to: [Open channel v2](202602131263-64-open-channel2-message-proposes-dual-funding.md)
+- Constraints: [Accept channel constraints](202602141725-accept-channel2-requirements.md)
+- Part of: [Channel v2 establishment](202602131262-channel-establishment-v2-supports-collaboration.md)
 
 ## Backlinks
-- [[202602131262-channel-establishment-v2-supports-collaboration.md]]
-- [[202602131263-64-open-channel2-message-proposes-dual-funding.md]]
-- [[202602141725-accept-channel2-requirements.md]]
+- [Channel Establishment V2 Supports Collaboration](202602131262-channel-establishment-v2-supports-collaboration.md)
+- [64 Open Channel2 Message Proposes Dual Funding](202602131263-64-open-channel2-message-proposes-dual-funding.md)
+- [Accept Channel2 Requirements](202602141725-accept-channel2-requirements.md)

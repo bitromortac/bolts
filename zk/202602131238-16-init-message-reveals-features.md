@@ -25,10 +25,10 @@ disconnect.
 Tags: #protocol #message #setup #initialization
 
 ## References
-- Parent: [[202602131213-setup-messages-coordinate-connection.md]]
-- Logic: [[202602131211-odd-rule-enables-extensibility.md]]
+- Parent: [Setup messages](202602131213-setup-messages-coordinate-connection.md)
+- Logic: [Odd rule](202602131211-odd-rule-enables-extensibility.md)
 
 ## Backlinks
-- [[202602131213-setup-messages-coordinate-connection.md]]
-- [[202602131271-bolt-1-base-protocol-defines-messaging.md]]
-- [[202602141535-init-message-requirements.md]]
+- [Setup Messages Coordinate Connection](202602131213-setup-messages-coordinate-connection.md)
+- [Bolt 1 Base Protocol Defines Messaging](202602131271-bolt-1-base-protocol-defines-messaging.md)
+- [Init Message Requirements](202602141535-init-message-requirements.md)

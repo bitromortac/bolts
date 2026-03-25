@@ -18,5 +18,5 @@ Tags:
 ## References
 
 ## Backlinks
-- [[202602131244-66-tx-add-input-message-contributes-utxos.md]]
-- [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
+- [66 Tx Add Input Message Contributes Utxos](202602131244-66-tx-add-input-message-contributes-utxos.md)
+- [Interactive Transaction Construction Enables Collaboration](202602131261-interactive-transaction-construction-enables-collaboration.md)

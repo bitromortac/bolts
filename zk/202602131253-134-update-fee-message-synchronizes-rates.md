@@ -22,7 +22,7 @@ acknowledge.
 Tags: #protocol #message #fee #management
 
 ## References
-- Part of: [[202602131245-normal-operation-uses-htlcs.md]]
+- Part of: [Normal operation](202602131245-normal-operation-uses-htlcs.md)
 
 ## Backlinks
-- [[202602131245-normal-operation-uses-htlcs.md]]
+- [Normal Operation Uses Htlcs](202602131245-normal-operation-uses-htlcs.md)

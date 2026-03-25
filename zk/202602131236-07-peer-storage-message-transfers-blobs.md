@@ -16,9 +16,9 @@ rate-limited to one update per minute.
 Tags: #protocol #message #backup #peer-storage
 
 ## References
-- Context: [[202602131233-peer-storage-backs-up-critical-data.md]]
-- Retrieval: [[202602131237-09-peer-storage-retrieval-message-recovers-blobs.md]]
+- Context: [Peer storage](202602131233-peer-storage-backs-up-critical-data.md)
+- Retrieval: [Storage retrieval](202602131237-09-peer-storage-retrieval-message-recovers-blobs.md)
 
 ## Backlinks
-- [[202602131233-peer-storage-backs-up-critical-data.md]]
-- [[202602131237-09-peer-storage-retrieval-message-recovers-blobs.md]]
+- [Peer Storage Backs Up Critical Data](202602131233-peer-storage-backs-up-critical-data.md)
+- [09 Peer Storage Retrieval Message Recovers Blobs](202602131237-09-peer-storage-retrieval-message-recovers-blobs.md)

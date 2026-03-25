@@ -5,11 +5,10 @@ their peers. This service allows nodes to safeguard important information,
 enhancing network resilience and providing a recovery path in case of data loss.
 
 ## Mechanism
-Nodes use the [[202602131236-07-peer-storage-message-transfers-blobs.md]] to
-request storage and the
-[[202602131237-09-peer-storage-retrieval-message-recovers-blobs.md]] to retrieve
-it. The data stored is limited to 65,531 bytes to fit within a single Lightning
-message.
+Nodes use [peer_storage](202602131236-07-peer-storage-message-transfers-blobs.md)
+to request storage and [peer_storage_retrieval](202602131237-09-peer-storage-retrieval-message-recovers-blobs.md)
+to retrieve it. The data stored is limited to 65,531 bytes to fit within a
+single Lightning message.
 
 ## Security and Privacy
 The sender MUST encrypt the data to ensure its integrity and SHOULD pad the blob
@@ -20,11 +19,11 @@ backups.
 Tags: #protocol #backup #peer-storage #redundancy
 
 ## References
-- Option: [BOLT #9](09-features.md)
-- Message: [[202602131236-07-peer-storage-message-transfers-blobs.md]]
-- Retrieval: [[202602131237-09-peer-storage-retrieval-message-recovers-blobs.md]]
+- Option: [BOLT #9](../09-features.md)
+- Message: [Storage transfer](202602131236-07-peer-storage-message-transfers-blobs.md)
+- Retrieval: [Storage retrieval](202602131237-09-peer-storage-retrieval-message-recovers-blobs.md)
 
 ## Backlinks
-- [[202602131200-Bolt-Defines-Layer-2-Protocol.md]]
-- [[202602131236-07-peer-storage-message-transfers-blobs.md]]
-- [[202602131237-09-peer-storage-retrieval-message-recovers-blobs.md]]
+- [Bolt Defines Layer 2 Protocol](202602131200-Bolt-Defines-Layer-2-Protocol.md)
+- [07 Peer Storage Message Transfers Blobs](202602131236-07-peer-storage-message-transfers-blobs.md)
+- [09 Peer Storage Retrieval Message Recovers Blobs](202602131237-09-peer-storage-retrieval-message-recovers-blobs.md)

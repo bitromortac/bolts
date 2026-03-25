@@ -1,7 +1,7 @@
 # Commitment Number Tracks Updates
 
 A commitment number is a 48-bit incrementing counter for each
-[[202602131207-commitment-tx-represents-channel-state.md]].
+[commitment transaction](202602131207-commitment-tx-represents-channel-state.md).
 
 ## Independence
 These counters are managed independently for each peer in the channel and
@@ -12,8 +12,8 @@ accurate synchronization.
 Tags: #counter #commitment #state-tracking
 
 ## References
-- Container: [[202602131207-commitment-tx-represents-channel-state.md]]
+- Container: [Commitment transaction](202602131207-commitment-tx-represents-channel-state.md)
 
 ## Backlinks
-- [[202602131207-commitment-tx-represents-channel-state.md]]
-- [[202602131254-136-channel-reestablish-message-synchronizes-reconnection.md]]
+- [Commitment Tx Represents Channel State](202602131207-commitment-tx-represents-channel-state.md)
+- [136 Channel Reestablish Message Synchronizes Reconnection](202602131254-136-channel-reestablish-message-synchronizes-reconnection.md)

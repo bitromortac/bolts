@@ -35,12 +35,12 @@ for the responder's unilateral close transaction.
 Tags: #protocol #message #channel-establishment #v1
 
 ## References
-- Workflow: [[202602131226-v1-workflow-locks-parameters.md]]
-- Constraints: [[202602141505-accept-channel-requirements.md]]
-- Responds to: [[202602131273-32-open-channel-message-proposes-parameters.md]]
+- Workflow: [v1 establishment](202602131226-v1-workflow-locks-parameters.md)
+- Constraints: [Accept channel constraints](202602141505-accept-channel-requirements.md)
+- Responds to: [Open channel message](202602131273-32-open-channel-message-proposes-parameters.md)
 
 ## Backlinks
-- [[202602131226-v1-workflow-locks-parameters.md]]
-- [[202602131259-channel-id-uniquely-identifies-channels.md]]
-- [[202602131273-32-open-channel-message-proposes-parameters.md]]
-- [[202602141505-accept-channel-requirements.md]]
+- [V1 Workflow Locks Parameters](202602131226-v1-workflow-locks-parameters.md)
+- [Channel Id Uniquely Identifies Channels](202602131259-channel-id-uniquely-identifies-channels.md)
+- [32 Open Channel Message Proposes Parameters](202602131273-32-open-channel-message-proposes-parameters.md)
+- [Accept Channel Requirements](202602141505-accept-channel-requirements.md)

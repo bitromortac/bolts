@@ -16,9 +16,8 @@ with a higher fee rate, replacing the previous unbroadcast transaction.
 Tags: #protocol #rbf #transaction #collaboration
 
 ## References
-- Enabled by:
-  [[202602131261-interactive-transaction-construction-enables-collaboration.md]]
-- Uses: [[202602131250-72-tx-init-rbf-message-requests-fee-increase.md]]
+- Enabled by: [Interactive construction](202602131261-interactive-transaction-construction-enables-collaboration.md)
+- Uses: [RBF initiation](202602131250-72-tx-init-rbf-message-requests-fee-increase.md)
 
 ## Backlinks
-- [[202602131250-72-tx-init-rbf-message-requests-fee-increase.md]]
+- [72 Tx Init Rbf Message Requests Fee Increase](202602131250-72-tx-init-rbf-message-requests-fee-increase.md)

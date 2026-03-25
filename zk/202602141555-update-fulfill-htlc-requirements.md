@@ -21,9 +21,9 @@ providing the preimage.
 Tags: #requirement #bolt-2 #htlc #operation
 
 ## References
-- Defined in: [[202602131265-130-update-fulfill-htlc-supplies-preimage.md]]
-- Logic: [[202602131245-normal-operation-uses-htlcs.md]]
+- Defined in: [HTLC fulfill](202602131265-130-update-fulfill-htlc-supplies-preimage.md)
+- Logic: [Normal operation](202602131245-normal-operation-uses-htlcs.md)
 
 ## Backlinks
-- [[202602131265-130-update-fulfill-htlc-supplies-preimage.md]]
-- [[202602141530-Bolt-2-requirements.md]]
+- [130 Update Fulfill Htlc Supplies Preimage](202602131265-130-update-fulfill-htlc-supplies-preimage.md)
+- [Bolt 2 Requirements](202602141530-Bolt-2-requirements.md)

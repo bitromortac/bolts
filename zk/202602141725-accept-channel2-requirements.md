@@ -25,10 +25,10 @@ omitted in favor of a fixed 1% total balance reserve.
 Tags: #requirement #bolt-2 #dual-funding #establishment
 
 ## References
-- Defined in: [[202602131264-65-accept-channel2-acknowledges-dual-funding.md]]
-- Protocol: [[202602131262-channel-establishment-v2-supports-collaboration.md]]
-- Response to: [[202602141720-open-channel2-requirements.md]]
+- Defined in: [Accept channel v2](202602131264-65-accept-channel2-acknowledges-dual-funding.md)
+- Protocol: [Channel v2 establishment](202602131262-channel-establishment-v2-supports-collaboration.md)
+- Response to: [Open channel v2 requirements](202602141720-open-channel2-requirements.md)
 
 ## Backlinks
-- [[202602131264-65-accept-channel2-acknowledges-dual-funding.md]]
-- [[202602141530-Bolt-2-requirements.md]]
+- [65 Accept Channel2 Acknowledges Dual Funding](202602131264-65-accept-channel2-acknowledges-dual-funding.md)
+- [Bolt 2 Requirements](202602141530-Bolt-2-requirements.md)

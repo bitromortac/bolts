@@ -16,7 +16,7 @@ connection if in initial setup).
 Tags: #protocol #negotiation #error-handling
 
 ## References
-- Implemented by: [[202602131252-74-tx-abort-message-cancels-negotiation.md]]
+- Implemented by: [Transaction abort](202602131252-74-tx-abort-message-cancels-negotiation.md)
 
 ## Backlinks
-- [[202602131252-74-tx-abort-message-cancels-negotiation.md]]
+- [74 Tx Abort Message Cancels Negotiation](202602131252-74-tx-abort-message-cancels-negotiation.md)
