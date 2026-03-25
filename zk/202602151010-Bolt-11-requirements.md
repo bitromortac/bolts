@@ -19,3 +19,4 @@ Tags: #requirement #bolt-11 #entry-point #invoices
 
 ## Backlinks
 - [Bolt Protocol Requirements](202602141545-Bolt-protocol-requirements.md)
+- [Bolt 11 Architectural Limitations](202603251400-bolt-11-architectural-limitations.md)

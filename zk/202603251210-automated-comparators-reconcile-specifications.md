@@ -27,6 +27,6 @@ the canonical specifications.
 Tags: #ai #automation #zettelkasten #maintenance
 
 ## References
-- Supports: [Zettelkasten Enables Automated Architectural Conformance Reviews](202601081138-zk-for-automated-reviews.md)
+- Supports: [Zettelkasten Enables Automated Architectural Conformance Reviews](shared/202601081138-zk-for-automated-reviews.md)
 
 ## Backlinks
