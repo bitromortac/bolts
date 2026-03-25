@@ -8,6 +8,16 @@ specific structural and semantic rules must be followed when creating Zettels.
   - Example: `16-init-message-reveals-features.md`.
   - This ensures messages are sorted by their protocol ID.
 
+## Two-Part Zettelization Strategy
+A single protocol message or complex concept from the specification MUST be split
+into at least two distinct Zettels to separate concerns:
+- **Format / Concept Zettel:** Defines *what* the concept is, its high-level
+  intent, and its exact wire format or structure (if applicable).
+- **Requirements Zettel:** Extracts and lists all the constraints (RFC 2119
+  keywords) that implementations must follow. These SHOULD be categorized by role
+  (e.g., "Sending Node", "Receiving Node" or "Writer", "Reader"). Extremely long
+  requirement lists MAY be split into multiple Zettels.
+
 ## Content Precision
 - **Exact Fields:** Message definitions MUST list fields in the exact order
   defined in the specification.
